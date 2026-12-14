@@ -1,29 +1,39 @@
-# Olá, eu sou a Ana 👋
+# Ana Clara Maia Felippe: Engineering Portfolio
 
-Estudante de **Engenharia Aeroespacial (UFMG)** e **Engenharia Mecânica (PUC Minas)**, Brasil.
-Meu objetivo é trabalhar com **aerodinâmica** na Europa, no Canadá ou nos EUA.
+Double-degree student in **Aerospace Engineering** (Federal University of Minas Gerais, UFMG) and **Mechanical Engineering** (PUC Minas), with a double-degree program at Hochschule Schmalkalden, Germany.
 
-## O que eu faço aqui
+Focus: aerodynamics, structural design and lightweight systems, validated by simulation and physical testing.
 
-Este perfil reúne projetos em que eu **projeto, calculo, construo, testo e comparo a previsão com a realidade**. Em cada projeto eu mostro o objetivo, os requisitos, os cálculos, os testes, as falhas e o que aprendi.
+LinkedIn: [ana-clara-maia-felippe](https://www.linkedin.com/in/ana-clara-maia-felippe-74b9402b2/)
 
-## Projetos em destaque
+## Projects
 
-| Projeto | Área | Status |
+| Project | Role | Headline result |
 |---|---|---|
-| [Aeromodelo de papelão](projetos/aeromodelo-papelao) | Aerodinâmica, estabilidade, projeto | Em andamento |
-| [Transmissor RC com Arduino + PCB](projetos/controle-rc-arduino-pcb) | Eletrônica, embarcados | Em andamento |
+| [FCA-1 Guará ECO](projetos/fca-1-guara-eco) (2026) | Wing aerodynamics, CG and materials | -19.7% empty weight, -50% cruise fuel burn |
+| [SAE Aerodesign](projetos/sae-aerodesign-structures) (2024-2026) | Structures Manager | 18 kg static spar test passed, all flights completed |
+| [CFD analysis, SAE Aerodesign](projetos/cfd-aerodynamic-analysis) (2025) | CFD support | Lift 102.4 N / drag 23.68 N with 30° flaps (simulated) |
+| [Baja SAE](projetos/baja-sae-chassis) (2025-2026) | Chassis Manager | CAD and manufacturing drawings of the tubular frame |
+| [Formula SAE](projetos/formula-sae-chassis) (2025-2026) | Chassis and Structures | CAD and FEA of the spaceframe for torsional stiffness |
 
-## Ferramentas
+Values marked *simulated* come from CFD or FEA. Values marked *tested* come from physical tests.
 
-- **CAD:** SolidWorks, _(adicione outros)_
-- **Aerodinâmica:** XFLR5, _(AVL, OpenFOAM, etc.)_
-- **Eletrônica:** Arduino, EasyEDA
-- **Código:** Python, C/C++ (Arduino)
+## In progress
 
-## Contato
+- [Cardboard aircraft](projetos/aeromodelo-papelao): design, build and flight test of a low-cost aircraft, with a comparison between prediction and result (page in Portuguese for now).
+- [DIY RC transmitter with Arduino and custom PCB](projetos/controle-rc-arduino-pcb) (page in Portuguese for now).
 
-- LinkedIn: _(seu link)_
-- E-mail: _(seu e-mail)_
+## Experience
 
----
+**Embraer, Summer Engineering Intern, Executive Aviation (2026).** Cabin layout integration for the Phenom 100, Phenom 300, Praetor 500 and Praetor 600, working on aeronautical certification constraints (documentation and traceability) in CATIA V5, within multidisciplinary teams.
+
+## Skills and tools
+
+- **CAD:** SolidWorks, CATIA V5
+- **Aerodynamics:** XFLR5 (VLM2), CFD post-processing (ANSYS Fluent / Fluid Scenario)
+- **Structures:** FEA with SolidWorks Simulation, SIMSOLID and ANSYS; static load testing; composites, balsa and plywood prototyping
+- **Engineering practice:** trade-off studies, CG calculation, manufacturing drawings, technical reports, certification documentation and traceability
+
+## Project template
+
+The folder [modelo-projeto](modelo-projeto) is the template used for new projects: goal and requirements, calculations, CAD, tests, failures and lessons learned.

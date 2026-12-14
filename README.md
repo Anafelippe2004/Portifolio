@@ -4,6 +4,8 @@ Double-degree student in **Aerospace Engineering** (Federal University of Minas 
 
 Focus: aerodynamics, structural design and lightweight systems, validated by simulation and physical testing.
 
+**[Download the portfolio (PDF)](Engineering_Portfolio_Ana_Clara_Maia_Felippe.pdf)**
+
 LinkedIn: [ana-clara-maia-felippe](https://www.linkedin.com/in/ana-clara-maia-felippe-74b9402b2/)
 
 ## Projects

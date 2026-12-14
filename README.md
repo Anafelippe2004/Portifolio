@@ -1,41 +1,42 @@
-# Ana Clara Maia Felippe: Engineering Portfolio
+# Ana Clara Maia Felippe
 
-Double-degree student in **Aerospace Engineering** (Federal University of Minas Gerais, UFMG) and **Mechanical Engineering** (PUC Minas), with a double-degree program at Hochschule Schmalkalden, Germany.
+**Aerospace and Mechanical Engineering** | Aerodynamics, structures and lightweight design
 
-Focus: aerodynamics, structural design and lightweight systems, validated by simulation and physical testing.
+Double-degree student at UFMG (Aerospace) and PUC Minas (Mechanical), with a double-degree program at Hochschule Schmalkalden, Germany. I validate my designs with simulation and physical tests.
 
-**[Download the portfolio (PDF)](Engineering_Portfolio_Ana_Clara_Maia_Felippe.pdf)**
+**[Portfolio (PDF)](Engineering_Portfolio_Ana_Clara_Maia_Felippe.pdf)** | **[LinkedIn](https://www.linkedin.com/in/ana-clara-maia-felippe-74b9402b2/)**
 
-LinkedIn: [ana-clara-maia-felippe](https://www.linkedin.com/in/ana-clara-maia-felippe-74b9402b2/)
+## Featured projects
 
-## Projects
-
-| Project | Role | Headline result |
-|---|---|---|
-| [FCA-1 Guará ECO](projetos/fca-1-guara-eco) (2026) | Wing aerodynamics, CG and materials | -19.7% empty weight, -50% cruise fuel burn |
-| [SAE Aerodesign](projetos/sae-aerodesign-structures) (2024-2026) | Structures Manager | 18 kg static spar test passed, all flights completed |
-| [CFD analysis, SAE Aerodesign](projetos/cfd-aerodynamic-analysis) (2025) | CFD support | Lift 102.4 N / drag 23.68 N with 30° flaps (simulated) |
-| [Baja SAE](projetos/baja-sae-chassis) (2025-2026) | Chassis Manager | CAD and manufacturing drawings of the tubular frame |
-| [Formula SAE](projetos/formula-sae-chassis) (2025-2026) | Chassis and Structures | CAD and FEA of the spaceframe for torsional stiffness |
-
-Values marked *simulated* come from CFD or FEA. Values marked *tested* come from physical tests.
-
-## In progress
-
-- [Cardboard aircraft](projetos/aeromodelo-papelao): design, build and flight test of a low-cost aircraft, with a comparison between prediction and result (page in Portuguese for now).
-- [DIY RC transmitter with Arduino and custom PCB](projetos/controle-rc-arduino-pcb) (page in Portuguese for now).
+<table>
+<tr>
+<td width="280"><a href="projetos/fca-1-guara-eco"><img src="projetos/fca-1-guara-eco/midia/xflr5-polars-original-vs-extended.png" width="280" alt="XFLR5 polars"></a></td>
+<td><b><a href="projetos/fca-1-guara-eco">FCA-1 Guará ECO</a></b> (2026)<br>Redesign of a light aircraft for low fuel consumption: wing aerodynamics, CG and materials.<br><b>-19.7% empty weight, -50% cruise fuel burn, L/D from 28 to 33.</b></td>
+</tr>
+<tr>
+<td><a href="projetos/sae-aerodesign-structures"><img src="projetos/sae-aerodesign-structures/midia/aircraft-cad.png" width="280" alt="SAE Aerodesign aircraft"></a></td>
+<td><b><a href="projetos/sae-aerodesign-structures">SAE Aerodesign, Structures Manager</a></b> (2024-2026)<br>Structural sizing, FEA and prototyping of a micro-class radio-controlled aircraft.<br><b>18 kg static spar test passed, FEA confirmed, all flights completed.</b></td>
+</tr>
+<tr>
+<td><a href="projetos/cfd-aerodynamic-analysis"><img src="projetos/cfd-aerodynamic-analysis/midia/cfd-pressure-velocity.png" width="280" alt="CFD results"></a></td>
+<td><b><a href="projetos/cfd-aerodynamic-analysis">CFD analysis of the SAE aircraft</a></b> (2025)<br>CFD preprocessing and interpretation of lift, drag and flap/tail interaction.<br><b>Lift 102.4 N and drag 23.68 N with 30° flaps (simulated).</b></td>
+</tr>
+<tr>
+<td><a href="projetos/baja-sae-chassis"><img src="projetos/baja-sae-chassis/midia/tubular-frame-cad.png" width="280" alt="Baja SAE chassis"></a></td>
+<td><b><a href="projetos/baja-sae-chassis">Baja SAE, Chassis Manager</a></b> (2025-2026)<br>Tubular frame CAD, FEA optimization and manufacturing drawings.</td>
+</tr>
+<tr>
+<td><a href="projetos/formula-sae-chassis"><img src="projetos/formula-sae-chassis/midia/spaceframe-cad-iterations.png" width="280" alt="Formula SAE chassis"></a></td>
+<td><b><a href="projetos/formula-sae-chassis">Formula SAE, Chassis and Structures</a></b> (2025-2026)<br>Spaceframe CAD and FEA for torsional stiffness.</td>
+</tr>
+</table>
 
 ## Experience
 
-**Embraer, Summer Engineering Intern, Executive Aviation (2026).** Cabin layout integration for the Phenom 100, Phenom 300, Praetor 500 and Praetor 600, working on aeronautical certification constraints (documentation and traceability) in CATIA V5, within multidisciplinary teams.
+**Embraer, Summer Engineering Intern, Executive Aviation (2026).** Cabin layout integration for the Phenom and Praetor jets, with aeronautical certification documentation and traceability in CATIA V5.
 
-## Skills and tools
+## Tools
 
-- **CAD:** SolidWorks, CATIA V5
-- **Aerodynamics:** XFLR5 (VLM2), CFD post-processing (ANSYS Fluent / Fluid Scenario)
-- **Structures:** FEA with SolidWorks Simulation, SIMSOLID and ANSYS; static load testing; composites, balsa and plywood prototyping
-- **Engineering practice:** trade-off studies, CG calculation, manufacturing drawings, technical reports, certification documentation and traceability
+**CAD:** SolidWorks, CATIA V5 | **Aerodynamics:** XFLR5, ANSYS Fluent / Fluid Scenario | **Structures:** SIMSOLID, ANSYS, SolidWorks Simulation | **Prototyping:** composites, balsa, plywood
 
-## Project template
-
-The folder [modelo-projeto](modelo-projeto) is the template used for new projects: goal and requirements, calculations, CAD, tests, failures and lessons learned.
+<sub>Values marked "simulated" come from CFD or FEA; values marked "tested" come from physical tests.</sub>
